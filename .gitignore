@@ -3,3 +3,4 @@ __pycache__/
 .venv/
 .scannerwork/
 reportes-seguridad/
+token.txt
